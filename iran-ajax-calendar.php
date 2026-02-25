@@ -4,6 +4,7 @@ Plugin Name: تقویم ایران (شمسی، میلادی، قمری)
 Description: تقویم شمسی AJAX با نمایش اختیاری تاریخ میلادی، قمری، مناسبت‌ها، فونت قابل تنظیم و اعداد فارسی
 Version: 1.3
 Author: plv
+Author URI: https://aryanplv.ir
 Text Domain: iran-ajax-calendar
 */
 
@@ -262,3 +263,4 @@ function gregorian_to_jalali($gy,$gm,$gd){
 	$jd=1+(($days<186)?($days%31):(($days-186)%30));
 	return [$jy,$jm,$jd];
 }
+
